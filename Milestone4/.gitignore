@@ -1,0 +1,5 @@
+.env
+*.db*
+__pycache__/
+rag_input/*
+!rag_input/.gitkeep
