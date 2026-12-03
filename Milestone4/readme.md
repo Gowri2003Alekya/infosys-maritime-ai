@@ -60,9 +60,9 @@ Curated and bulk-imported **`taught_questions.csv`** (**220 unique maritime doma
 
 | Screenshot | Description |
 | :--- | :--- |
-| ![Docker Startup](screenshots/01_docker_up.jpg.png) | **`01_docker_up.jpg.png`** — `docker compose up` running in `OFF` mode with `200 OK` `/api/ready` health checks |
-| ![System Check](screenshots/02_system_check_off.jpg.png) | **`02_system_check_off.jpg.png`** — Admin → System check verifying `AI_MODE=OFF`, LLM/NLLB disabled, and 0 critical errors |
-| ![Teach Copilot 220](screenshots/03_teach_copilot_200.jpg.png) | **`03_teach_copilot_200.jpg.png`** — Admin → Teach Copilot showing `200 / 200` taught questions and `25/25` test pass rate |
-| ![Live Copilot Q&A](screenshots/04_copilot_qa_off.jpg.png) | **`04_copilot_qa_off.jpg.png`** — AI Copilot answering both a taught definition (`0.0s`) and a live SQL congestion query with chart |
-| ![Insights Before](screenshots/05a_copilot_insights_before.jpg.png) | **`05a_copilot_insights_before.jpg.png`** — Copilot Insights baseline before tuning (`93%` answered, `7%` unanswered) |
-| ![Insights After](screenshots/05b_copilot_insights_after.jpg.png) | **`05b_copilot_insights_after.jpg.png`** — Copilot Insights after tuning (`90%` cumulative answered, `10%` unanswered) |
+| ![image_alt](https://github.com/Gowri2003Alekya/infosys-maritime-ai/blob/3c27faee5a81775f19b6007ccd8202077005ddd8/Milestone4/screenshots/dockerstartup.jpeg) | — `docker compose up` running in `OFF` mode with `200 OK` `/api/ready` health checks |
+| ![image_alt](https://github.com/Gowri2003Alekya/infosys-maritime-ai/blob/3c27faee5a81775f19b6007ccd8202077005ddd8/Milestone4/screenshots/systemcheck.jpeg) |  — Admin → System check verifying `AI_MODE=OFF`, LLM/NLLB disabled, and 0 critical errors |
+| ![image_alt](https://github.com/Gowri2003Alekya/infosys-maritime-ai/blob/3c27faee5a81775f19b6007ccd8202077005ddd8/Milestone4/screenshots/teachcopilot.jpeg) |  — Admin → Teach Copilot showing `200 / 200` taught questions |
+| ![image_alt](https://github.com/Gowri2003Alekya/infosys-maritime-ai/blob/3c27faee5a81775f19b6007ccd8202077005ddd8/Milestone4/screenshots/aicopilotshowing_dontknow_sqlans.jpeg) |  — AI Copilot answering both a don't know   and a live SQL congestion query with chart |
+| ![image_alt](https://github.com/Gowri2003Alekya/infosys-maritime-ai/blob/3c27faee5a81775f19b6007ccd8202077005ddd8/Milestone4/screenshots/copilotbefore.jpeg) |  — Copilot Insights baseline before tuning (`93%` answered, `7%` unanswered) |
+| ![image_alt](https://github.com/Gowri2003Alekya/infosys-maritime-ai/blob/3c27faee5a81775f19b6007ccd8202077005ddd8/Milestone4/screenshots/copilotafter.jpeg) |  — Copilot Insights after tuning (`90%` cumulative answered, `10%` unanswered) |
