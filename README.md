@@ -9,8 +9,8 @@
 
 | Folder | Milestone Scope |
 | :--- | :--- |
-| [`Milestone1/`](Milestone/README.md) | Initial problem framing, data pipeline, and core freight quoting prototype |
-| [`milestone2/`](Milestone/readme.md) | Multi-agent architecture, RBAC, approvals, and core web dashboard |
+| [`Milestone1/`](Milestone1/README.md) | Initial problem framing, data pipeline, and core freight quoting prototype |
+| [`milestone2/`](Milestone2/readme.md) | Multi-agent architecture, RBAC, approvals, and core web dashboard |
 | [`Milestone3/`](Milestone3/readme.md) | Five enhanced freight simulators, Monte Carlo uncertainty analysis, Digital Twin, and Hybrid RAG Builder |
 | [`Milestone4/`](Milestone4/readme.md) | Production Dockerization (`FULL`/`LITE`/`OFF` modes), 200/200 Taught Copilot Q&A, `qa.py` routing tuning, verification screenshots, and final presentation |
 
