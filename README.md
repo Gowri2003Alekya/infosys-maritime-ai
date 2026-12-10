@@ -1,4 +1,4 @@
-# FreightQuote AI — Maritime AI Copilot & Multi-Agent Logistics Platform
+#  Agentic AI for Maritime Freight Pricing & Route Optimization
 
 **Team:** Smruti Ranjan Das, Abhinaya Sama, Mehak Rana, Peddimsetti Gowri Alekya, Shivam Kumar  
 **Repository:** `infosys-maritime-ai` (Milestones 1–4 Complete)
