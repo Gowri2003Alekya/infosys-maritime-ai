@@ -5,6 +5,13 @@
 
 ---
 
+## 🎥 Project Demo Video
+
+Watch the complete demonstration of our project:
+**Agentic AI for Maritime Freight Pricing and Route Optimization**.
+
+[▶ Watch Project Demo Video](https://github.com/Gowri2003Alekya/infosys-maritime-ai/blob/dda767fa84e47e9f058ed3fad5dda3a79e77fca5/Milestone4/screenshots/Maritime-ai%20video.mp4)
+
 ## Repository Structure
 
 | Folder | Milestone Scope |
