@@ -181,7 +181,7 @@ Full details and embedded screenshots are in [`Milestone4`](Milestone4/readme.md
 | :--- | :--- | :--- | :--- | :--- |
 | **`FULL`** | NVIDIA GPU >= 12 GB VRAM | Qwen2.5 (FP16/BF16) + NLLB-200 (FP16) | SQL + Agents + Hybrid RAG + 220 Taught Q&A | ~12–16 GB VRAM |
 | **`LITE`** | NVIDIA GPU 4–11 GB VRAM or CPU >= 15 GB RAM | 4-bit NF4 GPU or GGUF Q4 CPU | SQL + Agents + Hybrid RAG + 220 Taught Q&A | ~4–6 GB VRAM / RAM |
-| **`OFF`** | CPU-only laptop (< 15 GB RAM) | Disabled cleanly (`AI_MODE=OFF`) | Read-only SQL + Agents + Hybrid RAG + 220 Taught Q&A | **5.7GB / 7.32GB RAM / 34.68% / 800% CPU** |
+| **`OFF`** | CPU-only laptop (< 15 GB RAM) | Disabled cleanly (`AI_MODE=OFF`) | Read-only SQL + Agents + Hybrid RAG + 220 Taught Q&A | 5.7GB / 7.32GB RAM / 34.68% / 800% CPU |
 
 ### Copilot Knowledge Expansion & Empirical Before / After Results
 
