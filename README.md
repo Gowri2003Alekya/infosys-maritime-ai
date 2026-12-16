@@ -10,7 +10,8 @@
 Watch the complete demonstration of our project:
 **Agentic AI for Maritime Freight Pricing and Route Optimization**.
 
-[▶ Watch Project Demo Video](https://github.com/Gowri2003Alekya/infosys-maritime-ai/blob/dda767fa84e47e9f058ed3fad5dda3a79e77fca5/Milestone4/screenshots/Maritime-ai%20video.mp4)
+https://github.com/user-attachments/assets/537c2d9e-f85f-4647-bf34-0e0e11f53778
+
 
 ## Repository Structure
 
