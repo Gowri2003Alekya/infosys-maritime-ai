@@ -41,7 +41,7 @@ FreightQuote AI addresses these challenges through coordinated agents, data-driv
 | :--- | :--- |
 | **FreightQuote AI Main Application** | Freight operations, agents, database, simulators, Digital Twin, and AI Copilot |
 | **FreightQuote AI RAG Builder** | Website crawling, PDF discovery, extraction, chunking, indexing, retrieval evaluation, and knowledge-base export |
-| **`Milestone4/` Docker Stack** | Hardware-adaptive containerized deployment (`Dockerfile`, `docker-compose.yml`, `docker-compose.gpu.yml`, `entrypoint.sh`) |
+| **Docker Stack** | Hardware-adaptive containerized deployment (`Dockerfile`, `docker-compose.yml`, `docker-compose.gpu.yml`, `entrypoint.sh`) |
 
 ---
 
